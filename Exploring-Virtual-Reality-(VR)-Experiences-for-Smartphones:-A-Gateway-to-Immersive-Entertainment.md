@@ -1,0 +1,3 @@
+What is immersive experience in VR?
+‪What does immersion actually mean? - Think with Google‬‏
+In the context of virtual reality, "immersion" is the condition in which the user loses awareness of the fact that they are actually in an artificial world. He or she experiences the [Virtual Reality](https://shopphone12.blogspot.com/2023/11/virtual-reality-smartphones.html) with all of their senses and is able to, in contrast to cinematic "immersion", interact with the virtual environment.
